@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="11.3136in" height="11.3136in" viewBox="234.31000000000003 234.31000000000003 1131.36 1131.36">
+
+  <defs>
+<symbol id="nishikawa-tile" viewBox="0 0 800 800">
+  <g transform="translate(-400,-400)">
+    <rect x="0" y="0" width="2200" height="2100" fill="rgb(60,60,60)"/>
+    <defs>
+<symbol id="nishikawa" viewBox="0 0 100 200">
+  <rect x="0" y="0" width="100" height="200" fill="#d0d0d0"/>
+  <g>
+    <path d="M616 726H959C965 726 969 728 969 733C969 734 966 739 963 743C926 773 914 783 875 812C849 787 840 778 812 749H137C103 749 84 751 58 757L65 719C84 724 106 726 139 726H365C366 689 366 661 366 661C366 618 366 562 365 549H197C163 574 153 580 118 599C120 563 122 432 122 310V282C122 214 120 33 119 -38C119 -48 122 -50 139 -50C154 -50 168 -48 178 -45C185 -43 187 -41 187 -33V38H812V-32C812 -41 815 -44 827 -44C845 -44 863 -42 873 -40C878 -38 880 -35 880 -30C880 -29 880 -27 880 -25C879 21 877 264 877 379C877 417 877 450 877 505C904 521 912 527 912 535C912 540 909 543 903 549C880 569 873 575 848 595C828 576 822 570 803 549H616ZM553 726V549H432C434 596 434 613 435 726ZM365 526C363 461 358 429 346 384C322 299 288 247 209 173L217 163C259 190 280 205 302 224C351 268 386 320 407 380C421 423 427 459 431 526H553V370C553 302 553 302 552 274C557 228 565 225 672 225C759 225 785 233 785 261C785 275 780 282 764 289C754 294 753 296 753 315V428H743C715 327 714 322 705 296C700 283 698 282 672 282C665 282 660 282 657 282C619 282 616 284 616 302V526H812V61H187V526Z" transform="translate(50.000000,53.558727) scale(0.09220637,-0.09220637) translate(-513.500000,-381.000000)"/>
+    <path d="M56 -47C109 5 138 43 169 102C217 192 234 274 236 410C238 716 238 716 240 747C273 759 282 764 282 773C282 784 277 785 163 799C166 754 166 723 166 578C166 353 162 270 148 198C131 109 102 44 45 -37ZM460 775C463 742 464 729 464 691C467 388 467 388 467 297C467 190 466 118 464 48C465 40 468 37 478 37C478 37 479 37 481 37C490 38 498 38 503 38C531 40 540 44 540 55C540 56 540 57 540 58C538 168 535 500 535 724C571 736 577 740 577 749C577 754 574 757 568 759C552 765 511 771 460 775ZM771 802C774 719 777 580 777 454C777 269 775 43 773 -31C775 -41 780 -44 793 -44C808 -44 835 -41 842 -39C848 -37 850 -34 851 -28C847 283 845 501 845 625C845 667 845 693 846 750C884 765 889 769 889 777C889 790 873 793 771 802Z" transform="translate(50.000000,146.441273) scale(0.09220637,-0.09220637) translate(-467.000000,-377.500000)"/>
+  </g>
+</symbol>
+
+<symbol id="nishikawa-rotated" viewBox="0 0 200 100">
+  <g transform="translate(0,100) rotate(-90)">
+    <use href="#nishikawa" x="0" y="0" width="100" height="200"/>
+  </g>
+</symbol>
+
+<symbol id="both-groups" viewBox="0 0 1400 1300">
+  <g id="black-left-nishikawa">
+    <g fill="#000000"><use href="#nishikawa" x="0" y="0" width="100" height="200"/></g>
+    <g fill="#ffffff"><use href="#nishikawa" x="100" y="100" width="100" height="200"/></g>
+    <g fill="#000000"><use href="#nishikawa" x="200" y="200" width="100" height="200"/></g>
+    <g fill="#ffffff"><use href="#nishikawa" x="300" y="300" width="100" height="200"/></g>
+    <g fill="#000000"><use href="#nishikawa" x="400" y="400" width="100" height="200"/></g>
+    <g fill="#ffffff"><use href="#nishikawa" x="500" y="500" width="100" height="200"/></g>
+    <g fill="#000000"><use href="#nishikawa" x="600" y="600" width="100" height="200"/></g>
+    <g fill="#ffffff"><use href="#nishikawa" x="700" y="700" width="100" height="200"/></g>
+    <g fill="#000000"><use href="#nishikawa" x="800" y="800" width="100" height="200"/></g>
+    <g fill="#ffffff"><use href="#nishikawa" x="900" y="900" width="100" height="200"/></g>
+    <g fill="#000000"><use href="#nishikawa" x="1000" y="1000" width="100" height="200"/></g>
+    <g fill="#ffffff"><use href="#nishikawa" x="1100" y="1100" width="100" height="200"/></g>
+  </g>
+  <g id="black-right-nishikawa">
+    <g fill="#ffffff"><use href="#nishikawa-rotated" x="100" y="0" width="200" height="100"/></g>
+    <g fill="#000000"><use href="#nishikawa-rotated" x="200" y="100" width="200" height="100"/></g>
+    <g fill="#ffffff"><use href="#nishikawa-rotated" x="300" y="200" width="200" height="100"/></g>
+    <g fill="#000000"><use href="#nishikawa-rotated" x="400" y="300" width="200" height="100"/></g>
+    <g fill="#ffffff"><use href="#nishikawa-rotated" x="500" y="400" width="200" height="100"/></g>
+    <g fill="#000000"><use href="#nishikawa-rotated" x="600" y="500" width="200" height="100"/></g>
+    <g fill="#ffffff"><use href="#nishikawa-rotated" x="700" y="600" width="200" height="100"/></g>
+    <g fill="#000000"><use href="#nishikawa-rotated" x="800" y="700" width="200" height="100"/></g>
+    <g fill="#ffffff"><use href="#nishikawa-rotated" x="900" y="800" width="200" height="100"/></g>
+    <g fill="#000000"><use href="#nishikawa-rotated" x="1000" y="900" width="200" height="100"/></g>
+    <g fill="#ffffff"><use href="#nishikawa-rotated" x="1100" y="1000" width="200" height="100"/></g>
+    <g fill="#000000"><use href="#nishikawa-rotated" x="1200" y="1100" width="200" height="100"/></g>
+  </g>
+</symbol>
+    </defs>
+    <g id="layout-v5">
+    <g transform="translate(0,0)">
+      <use href="#both-groups" x="0" y="0" width="1400" height="1300"/>
+    </g>
+    <g transform="translate(400,0)">
+      <use href="#both-groups" x="0" y="0" width="1400" height="1300"/>
+    </g>
+    <g transform="translate(0,400)">
+      <use href="#both-groups" x="0" y="0" width="1400" height="1300"/>
+    </g>
+    <g transform="translate(0,800)">
+      <use href="#both-groups" x="0" y="0" width="1400" height="1300"/>
+    </g>
+    <g transform="translate(800,0)">
+      <use href="#both-groups" x="0" y="0" width="1400" height="1300"/>
+    </g>
+    </g>
+  </g>
+</symbol>
+  </defs>
+
+  <g id="matrix-2x2-rot45" transform="rotate(45 800 800)">
+    <use href="#nishikawa-tile" x="0" y="0" width="800" height="800"/>
+    <use href="#nishikawa-tile" x="800" y="0" width="800" height="800"/>
+    <use href="#nishikawa-tile" x="0" y="800" width="800" height="800"/>
+    <use href="#nishikawa-tile" x="800" y="800" width="800" height="800"/>
+  </g>
+
+</svg>
